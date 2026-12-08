@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="750" viewBox="0 0 1200 750" fill="none">
+  <rect width="1200" height="750" fill="#172638"/>
+  <g stroke="#24364B" stroke-width="1">
+    <line x1="200" y1="0" x2="200" y2="750"/>
+    <line x1="400" y1="0" x2="400" y2="750"/>
+    <line x1="600" y1="0" x2="600" y2="750"/>
+    <line x1="800" y1="0" x2="800" y2="750"/>
+    <line x1="1000" y1="0" x2="1000" y2="750"/>
+    <line x1="0" y1="150" x2="1200" y2="150"/>
+    <line x1="0" y1="300" x2="1200" y2="300"/>
+    <line x1="0" y1="450" x2="1200" y2="450"/>
+    <line x1="0" y1="600" x2="1200" y2="600"/>
+  </g>
+  <rect x="64" y="64" width="1072" height="622" stroke="#C6AD7B" stroke-opacity="0.55" stroke-width="1.5"/>
+  <rect x="96" y="96" width="160" height="36" fill="#24364B" stroke="#C6AD7B" stroke-opacity="0.6"/>
+  <text x="176" y="119" text-anchor="middle" font-family="monospace" font-size="14" fill="#D7C29A" letter-spacing="3">PROJECT 01</text>
+  <text x="96" y="340" font-family="Georgia, serif" font-size="44" font-weight="600" fill="#F5F1E8" letter-spacing="1">SOFTGRID ERP / EMPLOYEE CRM</text>
+  <text x="96" y="392" font-family="monospace" font-size="18" fill="#C6AD7B" letter-spacing="4">ENTERPRISE PLATFORM</text>
+  <line x1="96" y1="440" x2="540" y2="440" stroke="#C6AD7B" stroke-width="1.5"/>
+  <rect x="820" y="210" width="260" height="320" stroke="#344A62" stroke-width="2" fill="#141B24" fill-opacity="0.7"/>
+  <rect x="845" y="240" width="210" height="12" fill="#344A62"/>
+  <rect x="845" y="272" width="140" height="10" fill="#C6AD7B" fill-opacity="0.6"/>
+  <rect x="845" y="310" width="210" height="110" stroke="#344A62" stroke-width="1.5"/>
+  <line x1="845" y1="420" x2="1055" y2="310" stroke="#C6AD7B" stroke-opacity="0.5" stroke-width="1.5"/>
+  <text x="96" y="625" font-family="monospace" font-size="14" fill="#929CA8" letter-spacing="3">SAMPLE ARCHITECTURAL PREVIEW — EDITABLE IN CMS</text>
+</svg>

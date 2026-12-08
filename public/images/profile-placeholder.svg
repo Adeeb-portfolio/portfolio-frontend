@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="960" viewBox="0 0 800 960" fill="none">
+  <rect width="800" height="960" fill="#ECE6DA"/>
+  <g stroke="#DDD5C7" stroke-width="1">
+    <line x1="160" y1="0" x2="160" y2="960"/>
+    <line x1="320" y1="0" x2="320" y2="960"/>
+    <line x1="480" y1="0" x2="480" y2="960"/>
+    <line x1="640" y1="0" x2="640" y2="960"/>
+    <line x1="0" y1="192" x2="800" y2="192"/>
+    <line x1="0" y1="384" x2="800" y2="384"/>
+    <line x1="0" y1="576" x2="800" y2="576"/>
+    <line x1="0" y1="768" x2="800" y2="768"/>
+  </g>
+  <rect x="64" y="64" width="672" height="832" stroke="#24364B" stroke-width="2" fill="#FCFAF5"/>
+  <rect x="84" y="84" width="632" height="792" stroke="#C6AD7B" stroke-width="1"/>
+  <circle cx="400" cy="360" r="110" fill="#24364B"/>
+  <circle cx="400" cy="360" r="134" stroke="#C6AD7B" stroke-width="1.5" stroke-dasharray="6 6"/>
+  <path d="M220 710C220 600 300 530 400 530C500 530 580 600 580 710" fill="#24364B"/>
+  <text x="400" y="382" text-anchor="middle" font-family="Georgia, serif" font-size="68" font-weight="600" fill="#F5F1E8" letter-spacing="4">MA</text>
+  <text x="400" y="795" text-anchor="middle" font-family="monospace" font-size="18" fill="#24364B" letter-spacing="4">PORTRAIT PLACEHOLDER</text>
+  <text x="400" y="828" text-anchor="middle" font-family="monospace" font-size="13" fill="#69717B" letter-spacing="2">REPLACEABLE VIA ADMIN CMS</text>
+</svg>
