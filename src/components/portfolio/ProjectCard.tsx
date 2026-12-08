@@ -71,7 +71,12 @@ export function ProjectCard({
       >
         <div className="space-y-3">
           <div className="flex flex-wrap items-center justify-between gap-2">
-            <Badge variant="champagne">{project.category}</Badge>
+            <div className="flex flex-wrap items-center gap-2">
+              <Badge variant="champagne">{project.category}</Badge>
+              {project.underDevelopment ? (
+                <Badge variant="outline">Under Development</Badge>
+              ) : null}
+            </div>
             {project.isSampleData ? (
               <span className="font-mono text-[10px] uppercase tracking-widest text-foreground-muted">
                 Sample Record

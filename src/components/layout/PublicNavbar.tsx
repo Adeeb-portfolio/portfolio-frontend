@@ -5,6 +5,7 @@ import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { Download, Menu, X } from "lucide-react";
 import { ThemeToggle } from "@/components/common/ThemeToggle";
+import { BrandLogoMark } from "@/components/common/BrandLogoMark";
 import { Container } from "@/components/ui/Container";
 import { buttonStyles } from "@/components/ui/Button";
 import type { NavigationItem } from "@/types/portfolio";
@@ -53,11 +54,14 @@ function PublicNavbarInner({
           aria-label={`${fullName} Home`}
           className="flex shrink-0 items-center gap-3 text-foreground transition-opacity hover:opacity-85 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-champagne rounded-sm"
         >
-          <span className="flex h-8 w-8 items-center justify-center rounded-sm border border-champagne bg-navy font-heading text-base font-semibold text-on-navy">
-            MA
-          </span>
+          <BrandLogoMark
+            alt={`${fullName} brand portrait logo`}
+            sizeClassName="h-8 w-8 sm:h-9 sm:w-9"
+            sizes="36px"
+            priority
+          />
           <span className="font-heading text-xl font-semibold tracking-tight text-navy dark:text-foreground">
-            {wordmark}
+            {wordmark || "M. Adeeb"}
           </span>
         </Link>
 
@@ -212,9 +216,16 @@ export function PublicNavbar(props: PublicNavbarProps) {
       fallback={
         <header className="sticky top-0 z-40 h-16 border-b border-border bg-background/95 backdrop-blur-md">
           <Container className="flex h-16 items-center justify-between gap-4">
-            <span className="font-heading text-xl font-semibold tracking-tight text-navy dark:text-foreground">
-              {props.wordmark}
-            </span>
+            <div className="flex items-center gap-3">
+              <BrandLogoMark
+                alt={`${props.fullName} brand portrait logo`}
+                sizeClassName="h-8 w-8 sm:h-9 sm:w-9"
+                sizes="36px"
+              />
+              <span className="font-heading text-xl font-semibold tracking-tight text-navy dark:text-foreground">
+                {props.wordmark || "M. Adeeb"}
+              </span>
+            </div>
           </Container>
         </header>
       }

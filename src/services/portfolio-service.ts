@@ -248,6 +248,7 @@ export async function getProfile(): Promise<{
       location: d.location,
       availabilityStatus: "Available for Engineering Collaborations",
       emailPlaceholder: d.email,
+      phone: d.phone || "",
       profileImage: {
         url: d.profileImage?.url || "/images/profile-placeholder.svg",
         alt: d.profileImage?.alt || `${d.fullName} portrait`,
@@ -471,6 +472,7 @@ export async function getContactInfo(): Promise<ContactInfoData> {
       "Have a full-stack product idea, technical collaboration, or software engineering opportunity in mind? Send a message directly using the form.",
     location: profile.location,
     emailPlaceholder: profile.emailPlaceholder,
+    phone: profile.phone,
     availabilityNote: profile.availabilityStatus,
     responseNote:
       "Messages sent through this form are validated and stored directly in the CMS inbox.",

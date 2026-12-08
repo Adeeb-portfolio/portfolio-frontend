@@ -1,4 +1,5 @@
 import Link from "next/link";
+import { BrandLogoMark } from "@/components/common/BrandLogoMark";
 import { Container } from "@/components/ui/Container";
 import { BackToTopButton } from "@/components/layout/BackToTopButton";
 import { SocialLinksRow } from "@/components/layout/SocialLinksRow";
@@ -21,9 +22,11 @@ export function PublicFooter({ profile, footer }: PublicFooterProps) {
               href="/"
               className="inline-flex items-center gap-3 text-foreground"
             >
-              <span className="flex h-8 w-8 items-center justify-center rounded-sm border border-champagne bg-navy font-heading text-base font-semibold text-on-navy">
-                MA
-              </span>
+              <BrandLogoMark
+                alt={`${profile.fullName} brand portrait logo`}
+                sizeClassName="h-9 w-9 sm:h-10 sm:w-10"
+                sizes="40px"
+              />
               <span className="font-heading text-2xl font-semibold tracking-tight">
                 {profile.fullName}
               </span>

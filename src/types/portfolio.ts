@@ -30,6 +30,7 @@ export interface ProfileData {
   location: string;
   availabilityStatus: string;
   emailPlaceholder: string;
+  phone?: string;
   profileImage: ImageAsset;
   resumeUrl: string | null;
   resumeLabel: string;
@@ -96,6 +97,7 @@ export interface ProjectItem {
   githubUrl?: string;
   liveDemoUrl?: string;
   featured: boolean;
+  underDevelopment?: boolean;
   status: ContentStatus;
   isSampleData: boolean;
   displayOrder: number;
@@ -160,6 +162,7 @@ export interface ContactInfoData {
   description: string;
   location: string;
   emailPlaceholder: string;
+  phone?: string;
   availabilityNote: string;
   responseNote: string;
 }

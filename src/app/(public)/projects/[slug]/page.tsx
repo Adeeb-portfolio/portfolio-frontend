@@ -118,6 +118,9 @@ async function ProjectDetailContent({
           <div className="flex flex-wrap items-center gap-3">
             <Badge variant="champagne">{project.category}</Badge>
             {project.featured ? <Badge variant="navy">Featured</Badge> : null}
+            {project.underDevelopment ? (
+              <Badge variant="outline">Under Development</Badge>
+            ) : null}
             {project.isSampleData ? (
               <Badge variant="outline">Sample CMS Record</Badge>
             ) : null}

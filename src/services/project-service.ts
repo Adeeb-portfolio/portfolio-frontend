@@ -43,6 +43,9 @@ function mapPublicProject(doc: BackendPublicProject): ProjectItem {
     githubUrl: doc.githubUrl || undefined,
     liveDemoUrl: doc.liveDemoUrl || undefined,
     featured: doc.featured,
+    underDevelopment: /under development/i.test(
+      `${doc.shortDescription || ""} ${doc.description || ""}`
+    ),
     status: "published",
     isSampleData: false,
     displayOrder: doc.displayOrder ?? 1,

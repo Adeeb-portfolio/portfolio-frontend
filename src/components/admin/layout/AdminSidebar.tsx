@@ -9,6 +9,7 @@ import {
   type AdminNavGroup,
 } from "@/config/admin-navigation";
 import { AdminIcon } from "@/components/admin/common/AdminIcon";
+import { BrandLogoMark } from "@/components/common/BrandLogoMark";
 import { cn } from "@/lib/utils";
 
 interface AdminSidebarProps {
@@ -48,9 +49,12 @@ export function AdminSidebar({
             className="flex items-center gap-3 overflow-hidden"
             title="Portfolio CMS Dashboard"
           >
-            <span className="flex h-8 w-8 shrink-0 items-center justify-center rounded-sm border border-champagne bg-navy font-heading text-base font-semibold text-champagne">
-              MA
-            </span>
+            <BrandLogoMark
+              alt="Mohammad Adeeb Admin CMS logo"
+              sizeClassName="h-8 w-8 sm:h-9 sm:w-9"
+              sizes="36px"
+              priority
+            />
             {!isCompact ? (
               <div className="min-w-0">
                 <p className="font-mono text-[10px] uppercase tracking-widest text-champagne">

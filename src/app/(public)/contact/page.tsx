@@ -1,6 +1,6 @@
 import { Suspense } from "react";
 import type { Metadata } from "next";
-import { Mail, MapPin, ShieldAlert } from "lucide-react";
+import { Mail, MapPin, Phone, ShieldAlert } from "lucide-react";
 import { Breadcrumbs } from "@/components/common/Breadcrumbs";
 import { Container } from "@/components/ui/Container";
 import { Card } from "@/components/ui/Card";
@@ -88,6 +88,26 @@ async function ContactPageContent() {
                     </a>
                   </div>
                 </div>
+
+                {contactInfo.phone ? (
+                  <div className="flex items-start gap-3">
+                    <Phone
+                      className="mt-0.5 h-4 w-4 shrink-0 text-gold"
+                      aria-hidden="true"
+                    />
+                    <div>
+                      <p className="font-mono text-[11px] uppercase tracking-wider text-foreground-muted">
+                        Phone
+                      </p>
+                      <a
+                        href={`tel:${contactInfo.phone.replace(/[^\d+]/g, "")}`}
+                        className="text-navy dark:text-champagne hover:underline"
+                      >
+                        {contactInfo.phone}
+                      </a>
+                    </div>
+                  </div>
+                ) : null}
               </div>
 
               <div className="border-t border-border pt-4">
