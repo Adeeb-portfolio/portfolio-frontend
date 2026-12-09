@@ -12,6 +12,21 @@ const nextConfig: NextConfig = {
       { protocol: "https", hostname: "**" },
     ],
   },
+  async rewrites() {
+    const rawTarget = process.env.API_PROXY_TARGET?.trim();
+    if (!rawTarget) {
+      return [];
+    }
+    const targetOrigin = rawTarget
+      .replace(/\/$/, "")
+      .replace(/\/api\/v1$/i, "");
+    return [
+      {
+        source: "/api/v1/:path*",
+        destination: `${targetOrigin}/api/v1/:path*`,
+      },
+    ];
+  },
   async headers() {
     return [
       {

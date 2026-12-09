@@ -12,7 +12,10 @@ export async function fetchPublicEndpoint<T>(
   options: { revalidateSeconds?: number; timeoutMs?: number } = {}
 ): Promise<PublicFetchResult<T>> {
   const { revalidateSeconds = 30, timeoutMs = 8000 } = options;
-  const baseUrl = SITE_CONFIG.apiUrl.replace(/\/$/, "");
+  const proxyTarget = process.env.API_PROXY_TARGET?.trim();
+  const baseUrl = proxyTarget
+    ? `${proxyTarget.replace(/\/$/, "").replace(/\/api\/v1$/i, "")}/api/v1`
+    : SITE_CONFIG.apiUrl.replace(/\/$/, "");
   const normalized = path.startsWith("/") ? path : `/${path}`;
   const controller = new AbortController();
   const timer = setTimeout(() => controller.abort(), timeoutMs);

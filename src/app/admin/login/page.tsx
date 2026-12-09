@@ -21,7 +21,7 @@ type LoginFormValues = z.infer<typeof adminLoginSchema>;
 
 export default function AdminLoginPage() {
   const router = useRouter();
-  const { refreshSession, setAdminUser } = useAdminAuth();
+  const { refreshSession } = useAdminAuth();
   const [showPassword, setShowPassword] = useState(false);
   const [serverError, setServerError] = useState<string | null>(null);
 
@@ -42,12 +42,17 @@ export default function AdminLoginPage() {
   const onSubmit = async (values: LoginFormValues) => {
     setServerError(null);
     try {
-      const adminUser = await loginAdmin({
+      await loginAdmin({
         email: values.email,
         password: values.password,
       });
-      setAdminUser(adminUser);
-      await refreshSession();
+      const verifiedAdmin = await refreshSession();
+      if (!verifiedAdmin) {
+        setServerError(
+          "Sign-in succeeded, but the browser did not retain or send the session cookie. Allow cookies for this site (or disable third-party cookie blocking) and try again."
+        );
+        return;
+      }
       router.replace("/admin/dashboard");
     } catch (error) {
       if (error instanceof ApiClientError) {
